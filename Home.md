@@ -7,7 +7,7 @@ e.g.:
 
 _class BaseTableView: UITableView {_
 
-_override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {_
+_override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
 
 super.touchesEnded(touches, with: event)
 
