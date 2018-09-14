@@ -31,7 +31,10 @@ just override this method on your ViewController where you have table view
 
 
 func scrollViewDidScroll(_ scrollView: UIScrollView) {
+
 self.view.endEditing(true)
+
 }
 
-**### Awesome .you are done.**
+
+** Awesome .you are done.**
