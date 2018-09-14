@@ -9,9 +9,9 @@ _class BaseTableView: UITableView {_
 
 _override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {_
 
-_    super.touchesEnded(touches, with: event)_
+super.touchesEnded(touches, with: event)
 
-_    self.endEditing(true)_
+self.endEditing(true)
 
 }
 
@@ -21,7 +21,7 @@ _    self.endEditing(true)_
 
 **3.Now On your ViewController.swift create a IBOutlet of table view .**
 
-_e.g. : @IBOutlet weak var yourTableView: BaseTableView!_
+e.g. : @IBOutlet weak var yourTableView: BaseTableView!
 
 **4. now any touches on table view will handled the Keyboard as expected.**
 
@@ -30,11 +30,11 @@ _e.g. : @IBOutlet weak var yourTableView: BaseTableView!_
 **just override this method on your ViewController where you have table view**
 
 
-_func scrollViewDidScroll(_ scrollView: UIScrollView) {_
+ func scrollViewDidScroll(_ scrollView: UIScrollView) { 
 
-_self.view.endEditing(true)_
+ self.view.endEditing(true)
 
-_}_
+}
 
 
 ** Awesome .you are done.**
