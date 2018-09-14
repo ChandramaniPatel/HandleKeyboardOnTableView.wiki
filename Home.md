@@ -21,9 +21,9 @@ self.endEditing(true)
 
 **3.Now On your ViewController.swift create a IBOutlet of table view .**
 
-e.g. : @IBOutlet weak var yourTableView: BaseTableView!
+e.g. : IBOutlet weak var yourTableView: BaseTableView!
 
-**4. now any touches on table view will handled the Keyboard as expected.**
+**4. now any touches on table view will handle the Keyboard as expected.**
 
 
 **Ofcource you want to handle keyboard on scrolling tableview too .**
