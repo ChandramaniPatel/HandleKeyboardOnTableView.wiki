@@ -8,9 +8,13 @@ e.g.:
 class BaseTableView: UITableView {
 
 override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
+
     super.touchesEnded(touches, with: event)
+
     self.endEditing(true)
+
 }
+
 }
 
 2. Drag a tableview on to storyboard's ViewController and attribute inspector change class name to BaseTableView
