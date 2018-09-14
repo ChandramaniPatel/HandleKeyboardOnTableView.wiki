@@ -1,6 +1,8 @@
-Welcome to the HandleKeyboardOnTableView wiki!
+# Welcome to the HandleKeyboardOnTableView wiki!
+
 Try this .This is implemented on my working Project . Follow the steps.
-1.Create a Subclass of UITableView and override touches_ended method.
+
+**1.Create a Subclass of UITableView and override touches_ended method.**
 e.g.:
 class BaseTableView: UITableView {
 
